@@ -1,0 +1,18 @@
+<mxGraphModel>
+  <root>
+    <mxCell id="0"/>
+    <mxCell id="1" parent="0"/>
+    <!-- main shape; its own label is the middle text -->
+    <mxCell id="2" value="(a,action)" style="rounded=0;fillColor=#FFE6E6;fontStyle=2;fontFamily=Times New Roman;fontSize=16;fontColor=#000000;html=1;shadow=0;strokeColor=#000000;strokeWidth=2;container=1;dropTarget=0;expand=0;collapsible=0;newEdgeStyle={&quot;edgeStyle&quot;:&quot;none&quot;,&quot;curved&quot;:&quot;0&quot;,&quot;strokeWidth&quot;:&quot;2&quot;,&quot;strokeColor&quot;:&quot;#000000&quot;,&quot;endArrow&quot;:&quot;classic&quot;};points=[[0.5,0,0],[1,0.5,0],[0.5,1,0],[0,0.5,0]];" vertex="1" parent="1">
+      <mxGeometry width="100" height="34" as="geometry"/>
+    </mxCell>
+    <!-- top text -->
+    <mxCell id="3" value="t" style="text;html=1;movable=0;resizable=0;rotatable=0;pinX=center;pinY=top;align=center;verticalAlign=bottom;fontStyle=2;fontFamily=Times New Roman;fontSize=16;fontColor=#000000;" vertex="1" connectable="0" parent="2">
+      <mxGeometry x="20" y="-26" width="60" height="24" as="geometry"/>
+    </mxCell>
+    <!-- bottom text -->
+    <mxCell id="4" value="" style="text;html=1;movable=0;resizable=0;rotatable=0;pinX=center;pinY=bottom;align=center;verticalAlign=top;fontStyle=2;fontFamily=Times New Roman;fontSize=16;fontColor=#000000;" vertex="1" connectable="0" parent="2">
+      <mxGeometry x="20" y="36" width="60" height="24" as="geometry"/>
+    </mxCell>
+  </root>
+</mxGraphModel>
